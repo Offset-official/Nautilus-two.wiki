@@ -14,7 +14,8 @@
 * [Computing System Assembly](Computing-System-Assembly)
 * [Networking Assembly and Tether](Networking-Assembly-and-Tether)
 * [Sensor Assembly](Sensor-Assembly)
-* [OLED Assembly](OLED-Assembly)
+
+* [LED Assembly](LED-Assembly)
 * [Enclosure Assembly (Left)](Left-Enclosure-Assembly-Instructions)
 * [Enclosure Assembly (Right)](Right-Enclosure-Assembly-Instructions)
 * [Final Assembly](Final-LoCO-Assembly)
