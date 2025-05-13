@@ -1,10 +1,12 @@
-# LoCO Pelican
+# AUV Pelican
 
-Our preferred method for transporting LoCO is a Pelican case in which we’ve modified the foam pads to hold LoCO snuggly
-while also accommodating some additional tools and parts necessary for LoCO’s longer adventures. You can see images
-below that break down our loading of the Pelican case with LoCO and the additional hardware we fit inside for long term
+**Might remove this if no pictures are available**
+
+Our preferred method for transporting the AUV is a Pelican case in which we’ve modified the foam pads to hold the AUV snuggly
+while also accommodating some additional tools and parts necessary for the AUV’s longer adventures. You can see images
+below that break down our loading of the Pelican case with the AUV and the additional hardware we fit inside for long term
 field trials and the airport. All together, the final weight of this case with the AUV and additional parts is no more
-than 50.0 lbs.
+than 25.0 kg.
 
 **This method of transport is not fully guaranteed. We would recommend removing all of the rear thruster mounts from the robot and disconnecting entirely before traveling by air. Rough handling by airlines may cause a 3D printed part to snap under stress if it cannot move.**
 
