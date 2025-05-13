@@ -12,7 +12,8 @@ This section is divided into several sub-parts.
 
 We are using 14.8V batteries with attached XT-90 female connectors. For each battery, we take a male XT-90 connector, solder 14AWG wires for each terminal, and connect a blade-fuse (25A) in series with the positive terminal wire. Then we route the wires through the relay-circuit for switching. For powering the buck, we route 22AWG wires from the XT-90 connection (either male/female).
 
-
+### Inter-Enclosure Power
+We use 6 of the 8 bit RJ45 wires for transferring power and signal between the two hulls. We use 2 bits to transfer the relay-circuit signal from RPi Hull to the Nano Hull. 
 ### Buck/Transformer
 <img src="images/buck.png" width="400">
 
