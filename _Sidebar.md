@@ -19,11 +19,10 @@
 * [Enclosure Assembly (Right)](Right-Enclosure-Assembly-Instructions)
 * [Final Assembly](Final-LoCO-Assembly)
 ### Configuration Instructions
-* [Configuring the PixHawk](Configuring-the-PixHawk)
 * [OS Installation and Configuration (RPI)](OS-Installation-and-Configuration-(RPI))
 * [Software Installation (RPI)](Software-Installation-(RPI))
-* [OS Installation and Configuration (TX2)](Configuring-The-NVIDIA-Jetson-TX2)
-* [Software Installation (TX2)](Software-Installation-TX2)
+* [OS Installation and Configuration (Nano)](Configuring-The-NVIDIA-Jetson-Nano)
+* [Software Installation (Nano)](Software-Installation-Nano)
 * [Network Configuration](Network-Configuration)
 * [Package-Specific Documentation Index](Package-Documentation-Index)
 ### Operations Manual
