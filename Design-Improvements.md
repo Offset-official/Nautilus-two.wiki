@@ -1,5 +1,6 @@
-Over the course of building, maintaining, and repairing the LoCO AUV, we have decided to keep a record of sticking points and/or improvements that have been brought to our attention.
+Over the course of building Nautilus One, following are the major design improvements that we deem are essential:
 
-1. (5/17/2023) The 3s LiPO batteries LoCO is designed to accommodate can vary slightly in size. This can cause difficulties inserting and removing the electronics boards from the tubes, as the batteries press up against the inside of the tube.
-
-2. (5/17/2023) After four years of use, one of the pins on the MOSFET used in the power circuit broke, due to the metal fatiguing. This likely happened from bending the wire back and forth when batteries were plugged/unplugged. In future constructions, apply a generous amount of hot glue to the MOSFET pins and connected wires before applying the large piece of heat shrink. This will help to reduce strain on the individual pins.
+1. The two hull design can be replaced by a single hull design. This reduces the electronic and water-proofing complexity of the robot, allowing for quicker updates and tests. 
+2. We can use PCBs instead of wires to make electronics easier.
+3. 4 thrusters is not enough. We should go for a 6 vector configuration to maximize the robot's mobility.
+4. The robot can look better with custom printed foams.

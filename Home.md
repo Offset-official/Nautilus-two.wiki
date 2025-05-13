@@ -1,4 +1,4 @@
-# Offset AUV 1.0 Documentation
+# Nautilus One Documentation
 
 ![](../blob/main/img/PerspectiveViewMiniBot.png?raw=true)
 Welcome to Nautilus One's Wiki! Here, you'll find some basic information about Nautilus's capabilities and licensing, assembly instructions, configuration instructions, and an operations manual.  We recommend reading in order first, then coming back to specifics you need later.
