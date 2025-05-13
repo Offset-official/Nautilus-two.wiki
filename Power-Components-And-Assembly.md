@@ -23,7 +23,7 @@ We are using 14.8V batteries with attached XT-90 female connectors. For each bat
 We use the Blue Robotics [Killswitch](https://bluerobotics.com/store/comm-control-power/switch/switch-10-5a-r1/). Since it is not rated for high-current, we are prompted to use a Relay Circuit for switching.
 
 ### Relay Circuit
-<img src="images/relay.png.png" width="400">
+<img src="images/relay.png" width="400">
 
 // TO DO
 
