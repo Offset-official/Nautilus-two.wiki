@@ -1,6 +1,6 @@
 # Data Offloading
 
-Take out the USB in the Pi or the SD card in the Jetson and offload the data to a computer. In the event that the robot
+Take out the SD card in the Jetson and the Pi and offload the data to a computer. In the event that the robot
 can not be unsealed, you may also SSH into the robot with the ethernet port and move it to your desired directory. Do
 not keep data on the robot longer than necessary, but ensure that the data is backed up somewhere else before deleting
 from the robot.
