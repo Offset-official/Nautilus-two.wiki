@@ -1,4 +1,4 @@
-# LoCO AUV 1.0 Documentation
+# Offset AUV 1.0 Documentation
 
 ![](../blob/main/img/PerspectiveViewMiniBot.png?raw=true)
 Welcome to the Offset AUV Wiki! Here, you'll find some basic information about LoCO's capabilities and licensing, assembly instructions, configuration instructions, and an operations manual.  We recommend reading in order first, then coming back to specifics you need later.
@@ -6,7 +6,7 @@ Welcome to the Offset AUV Wiki! Here, you'll find some basic information about L
 Please note that, as you can find in the [License information](License-Information), this is an open-source project. As such, we plan to release our updates and improvements to LoCO over time, we would like to see people submitting their own improvements and additions, and we hope to be helpful to people looking for help. However, we will **not provide commercial-level support for Offset AUV.** Due to the nature of the project, we cannot guarantee help or support for anyone who chooses to build their own LoCO, though we hope to create a mutually helpful and productive community around the robot. Thank you for your understanding.
 
 ### Basic Info
-* [LoCO 1.0 Capabilities and Limitations](LoCO-1.0-Capabilities-and-Limitations)
+* [Offset 1.0 Capabilities and Limitations](LoCO-1.0-Capabilities-and-Limitations)
 * [Read Before Building](Read-Before-Building)
 * [License information](License-Information)
 * [A Note On Names](A-Note-On-Names)
