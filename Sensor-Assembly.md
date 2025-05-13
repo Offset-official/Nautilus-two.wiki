@@ -6,3 +6,4 @@ This page contains instructions for the assembly of various sensor subsystems. S
 
 ## In-Use Sensors (Optional)
 + [SOS Probes](https://bluerobotics.com/store/sensors-cameras/leak-sensor/sos-probes/)
++ [Voltmeter](https://robu.in/product/0-28inch-0-100v-three-wire-dc-voltmeter-blue/)
