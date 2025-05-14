@@ -21,7 +21,6 @@ The construction of the physical components of Nautilus One is somewhat non-orde
 * [Computing System Assembly](Computing-System-Assembly)
 * [Networking Assembly and Tether](Networking-Assembly-and-Tether)
 * [Sensor Assembly](Sensor-Assembly)
-* [OLED Assembly](OLED-Assembly)
 * [Enclosure Assembly (Left)](Left-Enclosure-Assembly-Instructions)
 * [Enclosure Assembly (Right)](Right-Enclosure-Assembly-Instructions)
 * [Final Assembly](Final-LoCO-Assembly)
