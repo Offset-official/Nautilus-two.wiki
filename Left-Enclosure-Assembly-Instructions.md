@@ -1,185 +1,86 @@
-This page contains a description of the assembly process for the internals of the left enclosure of LoCO. Note that there may be slight differences in your build compared to these pictures, depending on your fabrication of certain parts, and the progress of the LoCO project over time. When figuring out what size screw to use for everything, please consult [Screw/Bolt Listing](Screw-Bolt-Listing), although for many of these parts, you can make modifications if you wish.
+# Left Enclosure (Control) Assembly Instructions
 
-**CLICK ON THE PICTURES TO SEE A FULL-SIZE VERSION**
+This guide details the assembly process for the internals of the left enclosure, which serves as the primary control center for the AUV. The left enclosure contains critical components including the Raspberry Pi 4, Blue Robotics Navigator, power management systems, thruster connections, and low light camera.
 
-You can check out this [Assembly Video](https://www.youtube.com/watch?v=u-yH7_fhDkE) to watch this being done.
+## Components Required
+- Raspberry Pi 4
+- Blue Robotics Navigator 
+- Power Distribution Board (PDB)
+- 14.6V Battery
+- Battery holder
+- Kill switch
+- Volt meter
+- Electronics tray
+- Two T200 thruster connections
+- Low light camera
+- Camera mounting bracket
+- Assorted screws and mounting hardware
+- Silicon grease
+- Gaskets
+- Tie rods
+- Flanges
+- Clear acrylic end cap (camera side)
+- Aluminum end cap with holes (opposite side)
+- Blank penetrators for unused holes
+- O-rings for flanges and end caps
 
-### Mounting The Plug Holder
-The first step is to mount the 3D printed plug holder to the MDF. Place nuts for penetrators in the appropriate places (consider epoxying them in for stability), and screw the part to the MDF. Test fit with an end cap before epoxying anything.
+## Assembly Steps
 
-<a href="../raw/main/img/build_process/ltube_step1_top.jpg">
-<img src="../raw/main/img/build_process/ltube_step1_top.jpg" alt="" 
-width="200" height="200"></a>
+### 1. Install Battery Mount
+Attach the 14.6V battery holder to the electronics tray board using appropriate screws. Test fit the battery to ensure proper alignment and clearance before proceeding.
 
-<a href="../raw/main/img/build_process/ltube_step1_bot.jpg">
-<img src="../raw/main/img/build_process/ltube_step1_bot.jpg" alt="" 
-width="200" height="200"></a>
+### 2. Mount Power Distribution Board
+Secure the PDB to the electronics tray base. Before mounting, ensure all necessary power leads are pre-soldered. Consider using connectors like XT60s for easier maintenance. Take care not to overtighten screws.
 
-<a href="../raw/main/img/build_process/ltube_step1_detail.jpg">
-<img src="../raw/main/img/build_process/ltube_step1_detail.jpg" alt="" 
-width="200" height="200"></a>
+### 3. Install Raspberry Pi 4 and Navigator
+Mount the Raspberry Pi 4 & Navigator to the electronics tray using appropriate screws. Attach the Navigator to the top of the assembly. Route power supply cables underneath for a cleaner installation.
 
-### Mounting the Batteries
-Now, you need to mount the batteries. Start by mounting the battery holders, with the appropriate nuts/bolts. Check the [Screw/Bolt Listing](Screw-Bolt-Listing) to find the appropriate ones. Once you've mounted the 3D printed parts, put in two batteries, to check that they fit, then remove them while you complete the rest of the assembly.
+### 4. Install Kill Switch
+Install the kill switch on the end cap. This component fits tightly, so take care during installation.
 
-<a href="../raw/main/img/build_process/ltube_step2_top.jpg">
-<img src="../raw/main/img/build_process/ltube_step2_top.jpg" alt="" 
-width="200" height="200"></a>
+### 5. Install the Volt Meter
+Install the volt meter in an accessible location to monitor the 14.6V battery level.
 
-<a href="../raw/main/img/build_process/ltube_step2_bot.jpg">
-<img src="../raw/main/img/build_process/ltube_step2_bot.jpg" alt="" 
-width="200" height="200"></a>
+### 6. Install Low Light Camera
+Mount the low light camera to the dedicated bracket using the provided screws. Ensure the camera is oriented correctly toward the clear acrylic end cap. Connect the camera to the Raspberry Pi using the appropriate cable and route it neatly along the electronics tray.
 
-<a href="../raw/main/img/build_process/ltube_step2_detail.jpg">
-<img src="../raw/main/img/build_process/ltube_step2_detail.jpg" alt="" 
-width="200" height="200"></a>
+### 7. Connect Thruster Controls
+Connect the two thruster control lines to the Navigator (Pixhawk):
+1. Connect the first thruster to Main Out 1
+2. Connect the second thruster to Main Out 2
 
-### Mounting the Power Distribution Board
-Now, mount the PDB to the MDF base with the appropriate screws. You need to solder everything to your PDB before mounting, but you'll also need to layout your parts on the board to decide on cable lengths. Or, you could solder connectors (like XT60s) to the PDB, and then use terminated cables on each end. Please be careful not to overtighten, and make sure that all the required leads are soldered on first. 
+### 8. Wire Power Management System
+Connect the power distribution system from the 14.6V battery to the PDB. Wire the kill switch into the power circuit to enable emergency shutdown.
 
-<a href="../raw/main/img/build_process/ltub_step3_top.jpg">
-<img src="../raw/main/img/build_process/ltub_step3_top.jpg" alt="" 
-width="200" height="200"></a>
+### 9. Connect Raspberry Pi to Navigator
+Connect the Raspberry Pi 4 to the Navigator using the telemetry cable for communication between the two systems.
 
-<a href="../raw/main/img/build_process/ltub_step3_bot.jpg">
-<img src="../raw/main/img/build_process/ltub_step3_bot.jpg" alt="" 
-width="200" height="200"></a>
+### 10. Install End Cap
+Attach the end cap to the 3D printed part using penetrator nuts. Ensure all cables are connected before securing the end cap, as post-installation connections are difficult. Make sure all endcap holes are filled either by cables or blank penetrators to maintain waterproof integrity.
 
-<a href="../raw/main/img/build_process/ltub_step3_detail.jpg">
-<img src="../raw/main/img/build_process/ltub_step3_detail.jpg" alt="" 
-width="200" height="200"></a>
+### 11. Final Enclosure Assembly
+After assembling all components on the electronics tray:
+1. Clean the edges of the enclosure tubes thoroughly
+2. Clean the gaskets and O-rings to ensure they are free of debris
+3. Apply silicon grease on the gaskets and O-rings evenly
+4. Place the gaskets on the edges of the enclosure tubes
+5. Carefully install O-rings on the flanges and end caps
+6. Attach the flanges with one side tie rods already connected
+7. Insert the electronics tray into the enclosure
+8. Tighten the tie rods from the opposite side in a star pattern to ensure equal force distribution
+9. Install the clear acrylic end cap on the camera side, ensuring the O-ring is properly seated and looks flat on all sides
+10. Install the aluminum end cap with holes on the opposite side, confirming proper O-ring placement
+11. Tighten all end cap screws in a star pattern until the O-ring appears flat around the entire circumference - do not overtighten
 
-### Mounting the Raspberry Pi and Pixhawk
-Now, attach the Raspberry Pi to the MDF, with the appropriate screws. The Pixhawk goes on top, but it's just mounted by velcro. Make sure that the 3D printed part is mounted on the RPI first. At this point, it's also easiest if you make sure that the Pixhawk power supply and the RPI power supply cables get routed under the RPI to their final locations. It's possible to pull them through after the fact (or run them over), but it's cleanest and easiest to just put them under and the Pi now.
+## Final Check
+Before sealing the enclosure:
+1. Verify all components are securely mounted
+2. Check all electrical connections
+3. Test the kill switch functionality
+4. Confirm the volt meter is displaying battery levels correctly
+5. Ensure the Raspberry Pi 4 and Navigator are properly connected
+6. Check that the low light camera is properly oriented and connected
+7. Verify all endcap holes are properly sealed with either cables or blank penetrators
+8. Check that all O-rings are properly seated and appear flat around their entire circumference
 
-<a href="../raw/main/img/build_process/ltube_step4_top.jpg">
-<img src="../raw/main/img/build_process/ltube_step4_top.jpg" alt="" 
-width="200" height="200"></a>
-
-<a href="../raw/main/img/build_process/ltube_step4_bot.jpg">
-<img src="../raw/main/img/build_process/ltube_step4_bot.jpg" alt="" 
-width="200" height="200"></a>
-
-<a href="../raw/main/img/build_process/ltube_step4_detail.jpg">
-<img src="../raw/main/img/build_process/ltube_step4_detail.jpg" alt="" 
-width="200" height="200"></a>
-
-### Mounting the Power Switch
-Now, mount the power switch on the outer edge of the MDF. This one will be difficult, as it's very tightly fit in.
-
-<a href="../raw/main/img/build_process/ltube_step5_top.jpg">
-<img src="../raw/main/img/build_process/ltube_step5_top.jpg" alt="" 
-width="200" height="200"></a>
-
-<a href="../raw/main/img/build_process/ltube_step5_bot.jpg">
-<img src="../raw/main/img/build_process/ltube_step5_bot.jpg" alt="" 
-width="200" height="200"></a>
-
-<a href="../raw/main/img/build_process/ltube_step5_detail.jpg">
-<img src="../raw/main/img/build_process/ltube_step5_detail.jpg" alt="" 
-width="200" height="200"></a>
-
-### Mounting and Connecting the Camera
-Depending on the camera you're using, this may differ, but in general, attach the camera to the mounting part, then attach the mounting part to the MDF. For the BlueRobotics Low-Light Cameras, there are three mounting holes. 
-
-<a href="../raw/main/img/build_process/ltube_step6_top.jpg">
-<img src="../raw/main/img/build_process/ltube_step6_top.jpg" alt="" 
-width="200" height="200"></a>
-
-<a href="../raw/main/img/build_process/ltube_step6_detail.jpg">
-<img src="../raw/main/img/build_process/ltube_step6_detail.jpg" alt="" 
-width="200" height="200"></a>
-
-### Mounting the Rear End Cap
-The end cap is attached to the 3D printed part with two penetrator nuts pressure fit/glued into the 3D printed part. So once you've got the 3D printed parts attached to the MDF and the penetrator nuts in the 3D printed part, you can attach the end cap to the end cap holder with two penetrators, using a penetrator wrench. This may be difficult, as the threads on penetrators sometimes are difficult to line up. Make sure you've already got all of the cables attached to the end cap before you do this step, attaching them afterward is frustrating at best.
-
-<a href="../raw/main/img/build_process/ltube_end_cap.jpg">
-<img src="../raw/main/img/build_process/ltube_end_cap.jpg" alt="" 
-width="200" height="200"></a>
-
-### Connecting Everything
-Now, we've got to connect everything. This will come in several parts: the Raspberry Pi GPIO, the Pixhawk inputs, the Pixhawk outputs, the power switch, and the network harness.
-
-#### Raspberry Pi GPIO
-First, just the active fan power supply is attached...
-
-<a href="../raw/main/img/build_process/rpi_wiring1.jpg">
-<img src="../raw/main/img/build_process/rpi_wiring1.jpg" alt="" 
-width="200" height="200"></a>
-
-Now the RPI's power supply. 
-
-<a href="../raw/main/img/build_process/rpi_wiring2.jpg">
-<img src="../raw/main/img/build_process/rpi_wiring2.jpg" alt="" 
-width="200" height="200"></a>
-
-Now the Pixhawk telemetry cable.
-
-<a href="../raw/main/img/build_process/rpi_wiring3.jpg">
-<img src="../raw/main/img/build_process/rpi_wiring3.jpg" alt="" 
-width="200" height="200"></a>
-
-#### Pixhawk Input
-
-First, make sure that the Pixhawk's power supply is attached. 
-
-<a href="../raw/main/img/build_process/rpi_wiring_4_pixhawk.jpg">
-<img src="../raw/main/img/build_process/rpi_wiring_4_pixhawk.jpg" alt="" 
-width="200" height="200"></a>
-
-Next, attach all the input cables: Telemetry to Telem1, power to power, and the depth sensor to I2c.
-
-<a href="../raw/main/img/build_process/pixhawk_plugs.jpg">
-<img src="../raw/main/img/build_process/pixhawk_plugs.jpg" alt="" 
-width="200" height="200"></a>
-
-#### Pixhawk Output and ESCs
-First, we plug the cables from the right-hand rear thruster into an ESC, and plug that ESC's signal cables into Pixhawk main out 1.
-
-<a href="../raw/main/img/build_process/pixhawk_1_esc.jpg">
-<img src="../raw/main/img/build_process/pixhawk_1_esc.jpg" alt="" 
-width="200" height="200"></a>
-<a href="../raw/main/img/build_process/ltube_bot_esc.jpg">
-<img src="../raw/main/img/build_process/ltube_bot_esc.jpg" alt="" 
-width="200" height="200"></a>
-
-Now, plug the cables from the left-hand rear thruster into an ESC, and plug that ESC's signal cables into Pixhawk main out 2.
-
-<a href="../raw/main/img/build_process/pixhawk_2_esc.jpg">
-<img src="../raw/main/img/build_process/pixhawk_2_esc.jpg" alt="" 
-width="200" height="200"></a>
-<a href="../raw/main/img/build_process/ltube_top_esc.jpg">
-<img src="../raw/main/img/build_process/ltube_top_esc.jpg" alt="" 
-width="200" height="200"></a>
-
-Lastly, plug Pixhawk main out 3 into two IECC cable pairs to connect the signal to the right enclosure, where the ESC for the central(pitch) thruster will be attached. We use orange and orange-white cables.
-
-<a href="../raw/main/img/build_process/pixhawk_3_esc.jpg">
-<img src="../raw/main/img/build_process/pixhawk_3_esc.jpg" alt="" 
-width="200" height="200"></a>
-<a href="../raw/main/img/build_process/ltube_esc_bridge.jpg">
-<img src="../raw/main/img/build_process/ltube_esc_bridge.jpg" alt="" 
-width="200" height="200"></a>
-
-#### Power Switch
-First, you need to connect the power switch to the left enclosure's PDB. For this, just match the cables: black, yellow, red (assuming that you fabricated both ends with the appropriate colors).
-
-<a href="../raw/main/img/build_process/power_switch_wiring.jpg">
-<img src="../raw/main/img/build_process/power_switch_wiring.jpg" alt="" 
-width="200" height="200"></a>
-
-Now, connect the two shorter cables to an IECC (preferably the same one you used for the ESC bridge). We use brown and brown-white. 
-
-<a href="../raw/main/img/build_process/ltube_power_switch_bridge.jpg">
-<img src="../raw/main/img/build_process/ltube_power_switch_bridge.jpg" alt="" 
-width="200" height="200"></a>
-
-#### Network Harness
-Lastly, get an IECC for your network harness, and connect it to the RPI network adaptor. 
-
-<a href="../raw/main/img/build_process/ltube_network.jpg">
-<img src="../raw/main/img/build_process/ltube_network.jpg" alt="" 
-width="200" height="200"></a>
-
-### Conclusion
-At this point, you've got a finished internal sub-assembly for the left enclosure. Move on to the right enclosure.
+After completing this assembly, your left control enclosure is ready to be integrated with the rest of the AUV system.

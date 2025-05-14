@@ -1,126 +1,86 @@
-This page contains a description of the assembly process for the internals of the right enclosure of LoCO. Note that there may be slight differences in your build compared to these pictures, depending on your fabrication of certain parts, and the progress of the LoCO project over time. When figuring out what size screw to use for everything, please consult [Screw/Bolt Listing](Screw-Bolt-Listing), although for many of these parts, you can make modifications if you wish.
+# Right Enclosure (ML Inference) Assembly Instructions
 
-**CLICK ON THE PICTURES TO SEE A FULL-SIZE VERSION**
+This guide details the assembly process for the internals of the right enclosure, which serves as the ML inference center for the AUV. The right enclosure contains critical components including the Jetson Nano, LED lighting system, power management systems, and thruster connections.
 
-You can check out this [Assembly Video](https://www.youtube.com/watch?v=u-yH7_fhDkE) to watch this being done.
+## Components Required
+- Jetson Nano
+- LED
+- Power Distribution Board (PDB)
+- 14.6V Battery
+- Battery holder
+- Volt meter
+- 2-inch LCD diagnostic screen
+- Screen mounting bracket
+- Electronics tray
+- Two thruster connections
+- Assorted screws and mounting hardware
+- Silicon grease
+- Gaskets
+- Tie rods
+- Flanges
+- Clear acrylic end cap
+- Aluminum end cap with holes (opposite side)
+- Blank penetrators for unused holes
+- O-rings for flanges and end caps
 
-### Mounting the Plug Holder
-The first step is to mount the 3D printed plug holder to the MDF. Place nuts for penetrators in the appropriate places (consider epoxying them in for stability), and screw the part to the MDF. Test fit with an end cap before epoxying anything.
+## Assembly Steps
 
-<a href="../raw/main/img/build_process/rtube_step1_top.jpg">
-<img src="../raw/main/img/build_process/rtube_step1_top.jpg" alt="" 
-width="200" height="200"></a>
+### 1. Install Battery Mount
+Attach the 14.6V battery holder to the electronics tray board using appropriate screws. Test fit the battery to ensure proper alignment and clearance before proceeding.
 
-<a href="../raw/main/img/build_process/rtube_step1_bot.jpg">
-<img src="../raw/main/img/build_process/rtube_step1_bot.jpg" alt="" 
-width="200" height="200"></a>
+### 2. Mount Power Distribution Board
+Secure the PDB to the electronics tray. Before mounting, ensure all necessary power leads are pre-soldered. Consider using connectors like XT60s for easier maintenance. Take care not to overtighten screws.
 
-<a href="../raw/main/img/build_process/rtube_step1_detail.jpg">
-<img src="../raw/main/img/build_process/rtube_step1_detail.jpg" alt="" 
-width="200" height="200"></a>
+### 3. Install Jetson Nano
+Mount the Jetson Nano to the electronics tray using appropriate screws. Route power supply cables underneath for a cleaner installation.
 
+### 4. Install the Volt Meter
+Install the volt meter in an accessible location to monitor the 14.6V battery level.
 
-### Mounting the Batteries
-Now, you need to mount the batteries. Start by mounting the battery holders, with the appropriate nuts/bolts. Check the [Screw/Bolt Listing](Screw-Bolt-Listing) to find the appropriate ones. Once you've mounted the 3D printed parts, put in two batteries, to check that they fit, then remove them while you complete the rest of the assembly.
+### 5. Install 2-inch LCD Diagnostic Screen
+1. Attach the screen mounting bracket to the electronics tray in a position visible through the clear end cap
+2. Mount the 2-inch LCD screen to the bracket using the provided screws
+3. Connect the screen to the Jetson Nano using appropriate cables (HDMI/USB)
+4. Route cables neatly along the electronics tray, securing with cable ties
+5. Ensure the screen is positioned to be clearly visible through the acrylic end cap
 
-<a href="../raw/main/img/build_process/rtube_step2_top.jpg">
-<img src="../raw/main/img/build_process/rtube_step2_top.jpg" alt="" 
-width="200" height="200"></a>
+### 6. Install LED Lighting System
+Attach the LED lighting system to the tie rods using tape. Ensure the LEDs are oriented correctly toward the clear acrylic end cap. Connect the LED system to the power source and route cables neatly along the electronics tray.
 
-<a href="../raw/main/img/build_process/rtube_step2_bot.jpg">
-<img src="../raw/main/img/build_process/rtube_step2_bot.jpg" alt="" 
-width="200" height="200"></a>
+### 7. Connect Thruster Controls
+Connect the two thruster control lines:
+1. Connect the first thruster to the designated output
+2. Connect the second thruster to the designated output
 
-<a href="../raw/main/img/build_process/rtube_step2_detail.jpg">
-<img src="../raw/main/img/build_process/rtube_step2_detail.jpg" alt="" 
-width="200" height="200"></a>
+### 8. Wire Power Management System
+Connect the power distribution system from the 14.6V battery to the PDB.
 
+### 9. Install End Cap
+Attach the end cap to the enclosure using penetrator nuts. Ensure all cables are connected before securing the end cap, as post-installation connections are difficult. Make sure all endcap holes are filled either by cables or blank penetrators to maintain waterproof integrity.
 
-### Mounting the Power Distribution Board
-Now, mount the PDB to the MDF base with the appropriate screws. You need to solder everything to your PDB before mounting, but you'll also need to layout your parts on the board to decide on cable lengths. Or, you could solder connectors (like XT60s) to the PDB, and then use terminated cables on each end. Please be careful not to overtighten, and make sure that all the required leads are soldered on first. 
+### 10. Final Enclosure Assembly
+After assembling all components on the electronics tray:
+1. Clean the edges of the enclosure tubes thoroughly
+2. Clean the gaskets and O-rings to ensure they are free of debris
+3. Apply silicon grease on the gaskets and O-rings evenly
+4. Place the gaskets on the edges of the enclosure tubes
+5. Carefully install O-rings on the flanges and end caps
+6. Attach the flanges with one side tie rods already connected
+7. Insert the electronics tray into the enclosure
+8. Tighten the tie rods from the opposite side in a star pattern to ensure equal force distribution
+9. Install the clear acrylic end cap, ensuring the O-ring is properly seated and looks flat on all sides
+10. Install the aluminum end cap with holes on the opposite side, confirming proper O-ring placement
+11. Tighten all end cap screws in a star pattern until the O-ring appears flat around the entire circumference - do not overtighten
 
-<a href="../raw/main/img/build_process/rtube_step3_top.jpg">
-<img src="../raw/main/img/build_process/rtube_step3_top.jpg" alt="" 
-width="200" height="200"></a>
+## Final Check
+Before sealing the enclosure:
+1. Verify all components are securely mounted
+2. Check all electrical connections
+3. Confirm the volt meter is displaying battery levels correctly
+4. Ensure the Jetson Nano is properly connected
+5. Verify the LCD diagnostic screen is functioning and visible through the end cap
+6. Verify the LED lighting system is properly attached to tie rods and oriented correctly
+7. Verify all endcap holes are properly sealed with either cables or blank penetrators
+8. Check that all O-rings are properly seated and appear flat around their entire circumference
 
-<a href="../raw/main/img/build_process/rtube_step3_bot.jpg">
-<img src="../raw/main/img/build_process/rtube_step3_bot.jpg" alt="" 
-width="200" height="200"></a>
-
-<a href="../raw/main/img/build_process/rtube_step3_detail.jpg">
-<img src="../raw/main/img/build_process/rtube_step3_detail.jpg" alt="" 
-width="200" height="200"></a>
-
-### Mounting the NVIDIA Jetson TX2
-First, attach the TX2 to the mounting part (you must do this first because of the screw orientations), then attach the mounting part to the MDF. Make sure to attach the Jetson power cable first, because it's impossible to attach while the TX2 is mounted to the MDF.
-
-<a href="../raw/main/img/build_process/rtube_step4_top.jpg">
-<img src="../raw/main/img/build_process/rtube_step4_top.jpg" alt="" 
-width="200" height="200"></a>
-
-<a href="../raw/main/img/build_process/rtube_step4_bot.jpg">
-<img src="../raw/main/img/build_process/rtube_step4_bot.jpg" alt="" 
-width="200" height="200"></a>
-
-<a href="../raw/main/img/build_process/rtube_step4_detail.jpg">
-<img src="../raw/main/img/build_process/rtube_step4_detail.jpg" alt="" 
-width="200" height="200"></a>
-
-### Mounting and Connecting the Camera
-Depending on the camera you're using, this may differ, but in general, attach the camera to the mounting part, then attach the mounting part to the MDF. For the BlueRobotics Low-Light Cameras, there are three mounting holes. 
-
-### Mounting and Connecting the OLED
-Screw the OLED into the OLED mount, then screw the OLED mount into the MDF. For our currently LoCO, the microcontroller which runs the OLED is simply dangling by its (very stiff) cables off the OLED, but if your don't want to do that, consider screwing the Trinket to the board (potentially with some electrical tape or rubber protecting it).
-
-<a href="../raw/main/img/build_process/rtube_step5_top.jpg">
-<img src="../raw/main/img/build_process/rtube_step5_top.jpg" alt="" 
-width="200" height="200"></a>
-
-<a href="../raw/main/img/build_process/rtube_step5_bot.jpg">
-<img src="../raw/main/img/build_process/rtube_step5_bot.jpg" alt="" 
-width="200" height="200"></a>
-
-<a href="../raw/main/img/build_process/rtube_step5_detail.jpg">
-<img src="../raw/main/img/build_process/rtube_step5_detail.jpg" alt="" 
-width="200" height="200"></a>
-
-### Mounting the Rear End Cap
-The end cap is attached to the 3D printed part with two penetrator nuts pressure fit/glued into the 3D printed part. So once you've got the 3D printed parts attached to the MDF and the penetrator nuts in the 3D printed part, you can attach the end cap to the end cap holder with two penetrators, using a penetrator wrench. This may be difficult, as the threads on penetrators sometimes are difficult to line up.  Make sure you've already got all of the cables attached to the end cap before you do this step, attaching them afterward is frustrating at best.
-
-<a href="../raw/main/img/build_process/right_end_cap_ext.jpg">
-<img src="../raw/main/img/build_process/right_end_cap_ext.jpg" alt="" 
-width="200" height="200"></a>
-
-### Connecting Everything
-Now, you need to connect everything. This includes connecting the Jetson to the PDB, the power switch signal cables, the ESC signal cables, and the between-enclosure network harness. 
-
-#### ESC Thruster Cables
-For this ESC, use the only remaining thruster, the center(pitch) thruster.
-
-<a href="../raw/main/img/build_process/rtube_esc.jpg">
-<img src="../raw/main/img/build_process/rtube_esc.jpg" alt="" 
-width="200" height="200"></a>
-
-#### ESC Signal Cables
-Connect your ESC signal cables to the same IECC cable you have connected to Pixhawk main out 3 (in our case, an orange and orange-white pair on an IECC).
-
-<a href="../raw/main/img/build_process/rtube_esc_bridge.jpg">
-<img src="../raw/main/img/build_process/rtube_esc_bridge.jpg" alt="" 
-width="200" height="200"></a>
-
-#### Power Switch Cables
-Connect your PDB power switch cables to the same IECC cable you have connected to the power switch on the left enclosure, in our case a brown and brown-white pair.
-
-<a href="../raw/main/img/build_process/rtube_power_switch_brdige.jpg">
-<img src="../raw/main/img/build_process/rtube_power_switch_brdige.jpg" alt="" 
-width="200" height="200"></a>
-
-#### Network Harness
-Connect the TX2 harness to the same IECC you connected the RPI to, as below.
-
-<a href="../raw/main/img/build_process/rtube_network.jpg">
-<img src="../raw/main/img/build_process/rtube_network.jpg" alt="" 
-width="200" height="200"></a>
-
-### Conclusion
-At this point, you've got a finished internal sub-assembly for the right enclosure. If your left enclosure is also finished, you're just about ready to finalize the assembly process.
+After completing this assembly, your right ML inference enclosure is ready to be integrated with the rest of the AUV system.

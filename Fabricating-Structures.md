@@ -14,6 +14,8 @@ Our 3D printed components include:
 - **Kill Switch**: Emergency cutoff mechanism for quickly disabling the AUV [STL file](https://plakshauniversity1-my.sharepoint.com/:f:/g/personal/abhinav_lodha_plaksha_edu_in/Es6XKuw_GUpGoQElhWN3P90BidDeUlohy-CJx4NDOveiEw?e=3TtPRn)
 - **Resin filled underwater Connector**: Waterproof electrical connection housing [STL file](https://plakshauniversity1-my.sharepoint.com/:u:/g/personal/abhinav_lodha_plaksha_edu_in/EYgFZZIM8P5Bjv2KI_nYitcBUz95-ZHDboJFCqBjc9lqXw?e=UnOJuq)
 - **Spacer for clamps**: Component ensuring correct spacing between clamped elements [STL file](https://plakshauniversity1-my.sharepoint.com/:u:/g/personal/abhinav_lodha_plaksha_edu_in/EUBnRbao17FHnD6ipW0Z3jAB4yuG5oblcauXdaAqpAFhoA?e=IxQVWb)
+- **Battery holders**: Component ensuring battery is held firmly inside the enclosures [STL file](https://plakshauniversity1-my.sharepoint.com/:f:/g/personal/abhinav_lodha_plaksha_edu_in/Ev154ztbRYhGqDjyXOg4LiABepG3ipcJ5L2FEbXNLd2_Xw?e=d1emfD)
+- **TPU electronics tray holder**: Component made from TPU so that it can flexible and also act as suspension for electronics tray [STL file](https://plakshauniversity1-my.sharepoint.com/:f:/g/personal/abhinav_lodha_plaksha_edu_in/EsbaD4BAJItLrlhvLBU4yaIBDjmR0xGNYLTbgStV1k19cQ?e=EgxilF)
 
 ## Laser Cut Parts
 
