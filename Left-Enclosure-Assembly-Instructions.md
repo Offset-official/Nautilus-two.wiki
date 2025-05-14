@@ -27,7 +27,7 @@ This guide details the assembly process for the internals of the left enclosure,
 ## Assembly Steps
 
 ### 1. Install Battery Mount
-Attach the 14.6V battery holder to the electronics tray board using appropriate screws. Test fit the battery to ensure proper alignment and clearance before proceeding.
+Attach the 14.8V battery holder to the electronics tray board using appropriate screws. Test fit the battery to ensure proper alignment and clearance before proceeding.
 
 ### 2. Mount Power Distribution Board
 Secure the PDB to the electronics tray base. Before mounting, ensure all necessary power leads are pre-soldered. Consider using connectors like XT60s for easier maintenance. Take care not to overtighten screws.
@@ -39,7 +39,7 @@ Mount the Raspberry Pi 4 & Navigator to the electronics tray using appropriate s
 Install the kill switch on the end cap. This component fits tightly, so take care during installation.
 
 ### 5. Install the Volt Meter
-Install the volt meter in an accessible location to monitor the 14.6V battery level.
+Install the volt meter in an accessible location to monitor the 14.8V battery level.
 
 ### 6. Install Low Light Camera
 Mount the low light camera to the dedicated bracket using the provided screws. Ensure the camera is oriented correctly toward the clear acrylic end cap. Connect the camera to the Raspberry Pi using the appropriate cable and route it neatly along the electronics tray.

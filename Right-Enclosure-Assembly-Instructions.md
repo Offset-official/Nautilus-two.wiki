@@ -6,7 +6,7 @@ This guide details the assembly process for the internals of the right enclosure
 - Jetson Nano
 - LED
 - Power Distribution Board (PDB)
-- 14.6V Battery
+- 14.8V Battery
 - Battery holder
 - Volt meter
 - 2-inch LCD diagnostic screen
@@ -26,7 +26,7 @@ This guide details the assembly process for the internals of the right enclosure
 ## Assembly Steps
 
 ### 1. Install Battery Mount
-Attach the 14.6V battery holder to the electronics tray board using appropriate screws. Test fit the battery to ensure proper alignment and clearance before proceeding.
+Attach the 14.8V battery holder to the electronics tray board using appropriate screws. Test fit the battery to ensure proper alignment and clearance before proceeding.
 
 ### 2. Mount Power Distribution Board
 Secure the PDB to the electronics tray. Before mounting, ensure all necessary power leads are pre-soldered. Consider using connectors like XT60s for easier maintenance. Take care not to overtighten screws.
@@ -35,7 +35,7 @@ Secure the PDB to the electronics tray. Before mounting, ensure all necessary po
 Mount the Jetson Nano to the electronics tray using appropriate screws. Route power supply cables underneath for a cleaner installation.
 
 ### 4. Install the Volt Meter
-Install the volt meter in an accessible location to monitor the 14.6V battery level.
+Install the volt meter in an accessible location to monitor the 14.8V battery level.
 
 ### 5. Install 2-inch LCD Diagnostic Screen
 1. Attach the screen mounting bracket to the electronics tray in a position visible through the clear end cap
@@ -53,7 +53,7 @@ Connect the two thruster control lines:
 2. Connect the second thruster to the designated output
 
 ### 8. Wire Power Management System
-Connect the power distribution system from the 14.6V battery to the PDB.
+Connect the power distribution system from the 14.8V battery to the PDB.
 
 ### 9. Install End Cap
 Attach the end cap to the enclosure using penetrator nuts. Ensure all cables are connected before securing the end cap, as post-installation connections are difficult. Make sure all endcap holes are filled either by cables or blank penetrators to maintain waterproof integrity.
