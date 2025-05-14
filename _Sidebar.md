@@ -1,5 +1,5 @@
 ### Basic Info
-* [LoCO 1.0 Capabilities and Limitations](LoCO-1.0-Capabilities-and-Limitations)
+* [Nautilus 1.0 Capabilities and Limitations](Nautilus-One-1.0-Capabilities-and-Limitations)
 * [Read Before Building](Read-Before-Building)
 * [License information](LicenseInformation)
 * [A Note On Names](A-Note-On-Names)
