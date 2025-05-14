@@ -2,4 +2,4 @@
 
 **If you find an error in the documentation or something insufficiently explained, please submit an issue on this repository.**
 
-*Inspired by [LoCO AUV](https://github.com/LoCO-AUV/loco_config/wiki)*
+*Fork of [LoCO AUV](https://github.com/LoCO-AUV/loco_config/wiki)*

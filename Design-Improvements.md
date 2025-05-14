@@ -1,7 +1,7 @@
 
 # Design Improvements
 
-During the development and maintenance of the Offset AUV, our team identified several challenges and areas for improvement. This document outlines implemented enhancements and planned improvements for future iterations.
+During the development and maintenance of the Nautilus One, our team identified several challenges and areas for improvement. This document outlines implemented enhancements and planned improvements for future iterations.
 
 ## Electronic and Mechanical Systems
 

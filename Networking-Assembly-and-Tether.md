@@ -4,7 +4,7 @@ The networking system of Nautilus One is in two parts - Tether and Inter-Enclosu
 
 We have 2 variants of a tether.
 1. RJ45 Cable - We use a 5m long and 6.5mm thick RJ45 cable. We cut its other end and route it through the WetLink Penetrator. Then, we use an RJ45 crimping tool to re-attach the end and connect it to the RPi4 via a USB-A to Ethernet Adapter.
-2. Subconn - We use a subconn connection (made for underwater ROVs) as a tether. More details [here](https://www.macartney.com/connectivity/subconn/subconn-ethernet-series/).
+2. Cobalt cable - We use a cobalt cable connection (made for underwater ROVs) as a tether. More details [here](https://www.macartney.com/connectivity/subconn/subconn-ethernet-series/).
 
 The networking configuration for the tether can be found in the relevant manual.
 

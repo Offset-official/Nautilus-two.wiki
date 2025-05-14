@@ -6,7 +6,7 @@ This guide details the assembly process for the internals of the right enclosure
 - Jetson Nano
 - LED
 - Power Distribution Board (PDB)
-- 14.6V Battery
+- 14.8V Battery
 - Battery holder
 - Volt meter
 - Electronics tray
@@ -24,7 +24,7 @@ This guide details the assembly process for the internals of the right enclosure
 ## Assembly Steps
 
 ### 1. Install Battery Mount
-Attach the 14.6V battery holder to the electronics tray board using appropriate screws. Test fit the battery to ensure proper alignment and clearance before proceeding.
+Attach the 14.8V battery holder to the electronics tray board using appropriate screws. Test fit the battery to ensure proper alignment and clearance before proceeding.
 
 ### 2. Mount Power Distribution Board
 Secure the PDB to the electronics tray. Before mounting, ensure all necessary power leads are pre-soldered. Consider using connectors like XT60s for easier maintenance. Take care not to overtighten screws.
@@ -33,7 +33,7 @@ Secure the PDB to the electronics tray. Before mounting, ensure all necessary po
 Mount the Jetson Nano to the electronics tray using appropriate screws. Route power supply cables underneath for a cleaner installation.
 
 ### 4. Install the Volt Meter
-Install the volt meter in an accessible location to monitor the 14.6V battery level.
+Install the volt meter in an accessible location to monitor the 14.8V battery level.
 
 ### 5. Install LED Lighting System
 Attach the LED lighting system to the tie rods using tape. Ensure the LEDs are oriented correctly toward the clear acrylic end cap. Connect the LED system to the power source and route cables neatly along the electronics tray.

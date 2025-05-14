@@ -6,7 +6,7 @@ This guide details the assembly process for the internals of the left enclosure,
 - Raspberry Pi 4
 - Blue Robotics Navigator 
 - Power Distribution Board (PDB)
-- 14.6V Battery
+- 14.8V Battery
 - Battery holder
 - Kill switch
 - Volt meter
@@ -27,7 +27,7 @@ This guide details the assembly process for the internals of the left enclosure,
 ## Assembly Steps
 
 ### 1. Install Battery Mount
-Attach the 14.6V battery holder to the electronics tray board using appropriate screws. Test fit the battery to ensure proper alignment and clearance before proceeding.
+Attach the 14.8V battery holder to the electronics tray board using appropriate screws. Test fit the battery to ensure proper alignment and clearance before proceeding.
 
 ### 2. Mount Power Distribution Board
 Secure the PDB to the electronics tray base. Before mounting, ensure all necessary power leads are pre-soldered. Consider using connectors like XT60s for easier maintenance. Take care not to overtighten screws.
@@ -39,18 +39,16 @@ Mount the Raspberry Pi 4 & Navigator to the electronics tray using appropriate s
 Install the kill switch on the end cap. This component fits tightly, so take care during installation.
 
 ### 5. Install the Volt Meter
-Install the volt meter in an accessible location to monitor the 14.6V battery level.
+Install the volt meter in an accessible location to monitor the 14.8V battery level.
 
 ### 6. Install Low Light Camera
 Mount the low light camera to the dedicated bracket using the provided screws. Ensure the camera is oriented correctly toward the clear acrylic end cap. Connect the camera to the Raspberry Pi using the appropriate cable and route it neatly along the electronics tray.
 
 ### 7. Connect Thruster Controls
-Connect the two thruster control lines to the Navigator (Pixhawk):
-1. Connect the first thruster to Main Out 1
-2. Connect the second thruster to Main Out 2
+Connect the two thruster control lines to the Navigator
 
 ### 8. Wire Power Management System
-Connect the power distribution system from the 14.6V battery to the PDB. Wire the kill switch into the power circuit to enable emergency shutdown.
+Connect the power distribution system from the 14.8V battery to the PDB. Wire the kill switch into the power circuit to enable emergency shutdown.
 
 ### 9. Connect Raspberry Pi to Navigator
 Connect the Raspberry Pi 4 to the Navigator using the telemetry cable for communication between the two systems.
@@ -65,8 +63,8 @@ After assembling all components on the electronics tray:
 3. Apply silicon grease on the gaskets and O-rings evenly
 4. Place the gaskets on the edges of the enclosure tubes
 5. Carefully install O-rings on the flanges and end caps
-6. Attach the flanges with one side tie rods already connected
-7. Insert the electronics tray into the enclosure
+6. Insert the electronics tray into the enclosure
+7. Attach the flanges with one side tie rods already connected
 8. Tighten the tie rods from the opposite side in a star pattern to ensure equal force distribution
 9. Install the clear acrylic end cap on the camera side, ensuring the O-ring is properly seated and looks flat on all sides
 10. Install the aluminum end cap with holes on the opposite side, confirming proper O-ring placement
