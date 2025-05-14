@@ -1,4 +1,4 @@
-Included are two sample packing lists for traveling to field trials with LoCO.
+Included are two sample packing lists for traveling to field trials with Nautilus One.
 
 ## Short-Term Trial
 
