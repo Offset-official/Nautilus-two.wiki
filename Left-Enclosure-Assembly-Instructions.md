@@ -63,8 +63,8 @@ After assembling all components on the electronics tray:
 3. Apply silicon grease on the gaskets and O-rings evenly
 4. Place the gaskets on the edges of the enclosure tubes
 5. Carefully install O-rings on the flanges and end caps
-6. Attach the flanges with one side tie rods already connected
-7. Insert the electronics tray into the enclosure
+6. Insert the electronics tray into the enclosure
+7. Attach the flanges with one side tie rods already connected
 8. Tighten the tie rods from the opposite side in a star pattern to ensure equal force distribution
 9. Install the clear acrylic end cap on the camera side, ensuring the O-ring is properly seated and looks flat on all sides
 10. Install the aluminum end cap with holes on the opposite side, confirming proper O-ring placement
