@@ -27,7 +27,6 @@
   * [Batteries](Batteries-and-Charging)
   * [Data Offloading](Data-Offloading)
 * [Bench Operation](Bench-Operation)
-* [Transporting LoCO](Transporting-LoCO)
 * [Sample Packing Lists](Sample-Packing-Lists)
 * [Preparing for Deployment](Preparing-for-Deployment)
   * [General Deployment Concerns](General-Deployment-Concerns)
