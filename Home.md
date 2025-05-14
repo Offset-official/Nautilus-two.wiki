@@ -15,7 +15,7 @@ Welcome to Nautilus One's Wiki! Here, you'll find some basic information about N
 The construction of the physical components of Nautilus One is somewhat non-ordered. You can do things in whatever order you want for the most part, though some things will depend on others. 
 
 * [Design Improvements](Design-Improvements)
-* [Parts List](https://docs.google.com/spreadsheets/d/11RAL1izb-2vowIL02kaq4gF_TOTkj6Aj5-3dBDbLE1U/edit?usp=sharing)
+* [Parts List](Part-List)
 * [Fabricating Mounting Structures (General Instructions)](Fabricating-Structures)
 * [Power System Assembly](Power-System-Assembly)
 * [Thruster System Assembly](Thruster-System-Assembly)
