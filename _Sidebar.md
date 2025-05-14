@@ -22,7 +22,6 @@
 * [OS Installation and Configuration (Nano)](Configuring-The-NVIDIA-Jetson-Nano)
 * [Software Installation (Nano)](Software-Installation-Nano)
 * [Network Configuration](Network-Configuration)
-* [Package-Specific Documentation Index](Package-Documentation-Index)
 ### Operations Manual
 * [Regular Maintenance](Regular-Maintenance)
   * [Batteries](Batteries-and-Charging)
