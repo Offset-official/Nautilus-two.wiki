@@ -1,4 +1,5 @@
 # Nautilus One Documentation
+![image](https://github.com/user-attachments/assets/1b0fd5f8-8aa5-4bc2-ac7a-ec1781591ca7)
 
 Welcome to Nautilus One's Wiki! Here, you'll find some basic information about Nautilus's capabilities and licensing, assembly instructions, configuration instructions, and an operations manual.  We recommend reading in order first, then coming back to specifics you need later. This wiki is forked from [LOCO AUV](https://github.com/LoCO-AUV/loco_config/wiki) as our project was first inspired by LoCO.
 
