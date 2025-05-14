@@ -1,37 +1,61 @@
-# 3D Printed Parts
+This page details the creation of the various parts in Nautilus.
 
-This page details the creation of the various 3D printed parts in LoCO.  
+## 3D Printed Parts
 
-Any decent 3D printer should work for this robot, though the printer must be able to handle a print of at least 8 inches in one dimension.  A build plate of over 8 inches is recommended so that the larger parts can print horizontally for a stronger print.  The original parts were printed with a Lulzbot TAZ 6.  The most difficulty will come with preventing warps and higher precision on the smaller holes.
+All part designs were created using SolidWorks, which is preferred for its parametric modeling capabilities, comprehensive simulation tools, and excellent assembly management that allows for precise fit testing before manufacturing.
 
-While any filament material may work, it is recommended to use stronger materials that are stiff, such as PETG.  Remember that the plastic must withstand immersion in harsh conditions, such as chlorinated or saltwater, depending on the use of the robot. PLA or ABS should work, but the original LoCO used PETG plastic for higher temperature resistance, higher chemical resistance, and higher mechanical strength.
+We used:
+- Formlabs Form 3 SLA printer (expensive)
+- Bambu Labs Carbon X1 with 100% infill 
+
+Our 3D printed components include:
+- **Bucket for manipulator**: Container designed to pickup and drop golf balls during underwater missions [STL file](https://plakshauniversity1-my.sharepoint.com/:f:/g/personal/abhinav_lodha_plaksha_edu_in/Er8EcSmdEOtIrkJEDON8gtIB4HRuDeaCqA1gHVs5LVlkJA?e=tdKY7T)
+- **Connector for manipulator**: Interface component connecting the manipulator to the AUV frame [STL file](https://plakshauniversity1-my.sharepoint.com/:f:/g/personal/abhinav_lodha_plaksha_edu_in/Er8EcSmdEOtIrkJEDON8gtIB4HRuDeaCqA1gHVs5LVlkJA?e=tdKY7T)
+- **Kill Switch**: Emergency cutoff mechanism for quickly disabling the AUV [STL file](https://plakshauniversity1-my.sharepoint.com/:f:/g/personal/abhinav_lodha_plaksha_edu_in/Es6XKuw_GUpGoQElhWN3P90BidDeUlohy-CJx4NDOveiEw?e=3TtPRn)
+- **Resin filled underwater Connector**: Waterproof electrical connection housing [STL file](https://plakshauniversity1-my.sharepoint.com/:u:/g/personal/abhinav_lodha_plaksha_edu_in/EYgFZZIM8P5Bjv2KI_nYitcBUz95-ZHDboJFCqBjc9lqXw?e=UnOJuq)
+- **Spacer for clamps**: Component ensuring correct spacing between clamped elements [STL file](https://plakshauniversity1-my.sharepoint.com/:u:/g/personal/abhinav_lodha_plaksha_edu_in/EUBnRbao17FHnD6ipW0Z3jAB4yuG5oblcauXdaAqpAFhoA?e=IxQVWb)
+
+## Laser Cut Parts
+
+We export DXF files directly from SolidWorks sketches for our laser cutting needs. Our laser cut components include:
+
+- **Weight plates**: 8mm thickness, providing ballast and structural support [DXF file](https://plakshauniversity1-my.sharepoint.com/:f:/g/personal/abhinav_lodha_plaksha_edu_in/EuhwNFwvGQROuq9IEUYVRxQBGrruBD9XCcuziDSMfbcsYA?e=pQEqrC)
+- **Electronics plate**: 3mm thickness (could have been 5mm), serving as the mounting surface for electronic components [DXF file](https://plakshauniversity1-my.sharepoint.com/:f:/g/personal/abhinav_lodha_plaksha_edu_in/Ek8DQRI-2txKk1QLcW62ba4BYyEgK4Q1DJzKTjejJKBE4A?e=5HtUwe)
+- **Camera mounts**: 3mm thickness. For mounting the low light cameras on the electronics tray. [DXF file](https://plakshauniversity1-my.sharepoint.com/:f:/g/personal/abhinav_lodha_plaksha_edu_in/ElqinEuesF9BloBHDfgUIdUBYBF7wEWKR22ko5a1ug8fIQ?e=9hxqXx)
+
+## Printing Stickers
+
+To ensure proper handling during transportation and assembly, we created several types of stickers:
+
+- **Fragile stickers**: Applied to the AUV transport case to alert handlers about delicate contents
+- **Orientation stickers**: Used to mark correct clamp positions and AUV orientation for assembly
+- **Branding stickers**: Offset printed for team identity
+
+
 
 ## General Tips
+### Small Holes and Threading
 
-### Bed Adhesion
-Make sure you are getting good bed adhesion when you are printing your parts, as warped plastic makes assemblies much more difficult.  Depending on the 3D printer you are using, adjusting the bed temperature, adding tape to the bed, or using a gluestick on the bed may help with adhesion.  For the Lulzbot TAZ 6 printer with a glass bed, printing PETG worked best with a thin layer of washable Elmer's glue.
+3D printers struggle with small holes due to limited resolution and material behavior. Holes typically print undersized, requiring post-processing for proper fit.
 
-### Small Holes
-Printing holes can be difficult for any FDM 3D printer, no matter how fancy.  The easiest way to get good fits for screws and bolts is to print the holes slightly oversized to get close (holes print smaller than the actual dimensions for FDM printers) and then drill the hole out with the exact size you want.  Most holes in LoCO are slightly drilled out in the post-processing of the plastic to get good fits. 
+For simple bolt-through applications, printed holes work adequately when drilled to final size. However, for threaded connections that require repeated assembly/disassembly, printed threads wear out quickly and fail prematurely.
+
+For reliable threaded connections, we use heat set inserts. These metal threaded bushings:
+- Provide strong metal threads in plastic parts
+- Allow multiple assembly/disassembly cycles without degradation
+- Distribute load better than plastic threads
+
+#### Installing Heat Set Inserts:
+1. Design holes 0.1-0.2mm larger than insert diameter
+2. Heat soldering iron to 170-215°C 
+3. Place insert on hole (knurled edge down)
+4. Apply gentle pressure with iron until flush
+5. Allow 10-15 seconds cooling time
+
+Ensure at least 1-2mm wall thickness around inserts for structural integrity.
 
 ### Print Orientation
-The orientation of the part on the printer's bed is important for the strength of the part.  Always try to print with the strands of plastic (grain?) along where the force will be applied, so that the forces attempt to pull apart or crush the stands lengthwise.  The plastic will crack apart between layers, so avoid having major tension forces pulling the layers apart, though compression against layers is fine.  Print orientation also affects the support needed to print the part, so make sure to use an orientation that uses less support, for less post-processing.
 
-### Post-Processing
-The post-processing of the plastic is important to get a clean finish and good tolerances.  Drilling out holes to get the best tolerances can be very important.  Using a metal file can smooth a part to remove sharp edges and get better fits, though it also roughs up the plastic and changes the look of it.
-
-# Laser Cut Parts
-
-The original LoCO's wooden base plates are made of 1/4" Medium Density Fiberboard (MDF), which were cut using a laser cutter.  While it is possible to make these pieces by hand using drawings (such as the ones provided [here](Fabricating-Internal-Structures#laser-cut-parts)), using a laser cutter speeds up the process considerably while also improving precision.  Any material that is 1/4" thick could be used as long as it is stiff and non-conductive, but wood is easiest for cutting on a laser cutter and post-processing with common tools.
-
-While any good laser cutter should do, the original parts were cut on a Universal Laser Systems laser cutter.  The laser cutter only has to be large enough to cut a piece roughly 2 foot long of 1/4" MDF, which is not bad.  The CoralDraw program was used to transfer the .dxf file into a file for the laser cutter, but any program that does the same process should work.
-
-### Additional Notes
-
-The only important part of the manufacturing of the base plates other than the laser cutting itself is the addition of the chamfers on the bottom sides of the wood, where the bases contact the acrylic tubes in the final assembly.  These chamfers allow for the bases to sit a little lower in the tubing while still being very stiff and adding strength to the internal structure.  In the original LoCO, this was done after the laser cutting by using a dremel, though other tools could work as well.  The chamfer should be roughly a 45-degree angle that takes half the width of the sides off (see CAD below for better visualization).  This only needs to be applied to the bottom edges of the bases that face sideways out of the tubes, not the front or the back.  Increasing the size of the chamfer may be necessary to get a good fit into the acrylic tubes.
-
-Unlike 3D printing, laser cutting produces holes that are slightly oversized to what the original drawing specified, which is why the holes in the drawing are a little smaller than necessary (though this correction is smaller for a laser cutter than for a 3D printer).  For getting better precision, use the same technique as 3D printing, and drill the holes out manually to the desired size to fit the bolt or screw.  Depending on the material used and the head of the bolt/screw, washers should be used as to not damage the material when tightening the screws.  The original LoCO used washers for the smallest screws that attach 3D printed parts to the wood base.
-
-In one specific case, two small counterbores were used to insert screws into the wooden base.  This occurs on the outside screws that attach the Jetson mount to the right wooden base.  This is only needed for those two specific screws because they are so close to the edge of the base.  Carefully using a larger drill bit to add the two small counterbores should be enough.
-
-Additional holes may be added for attaching electronic or other components as necessary.
+Part orientation impacts strength and support requirements:
+- Align print layers parallel to applied forces
+- Choose orientations minimizing support structures for easier post-processing
