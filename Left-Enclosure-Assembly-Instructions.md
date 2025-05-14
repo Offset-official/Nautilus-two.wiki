@@ -45,9 +45,7 @@ Install the volt meter in an accessible location to monitor the 14.6V battery le
 Mount the low light camera to the dedicated bracket using the provided screws. Ensure the camera is oriented correctly toward the clear acrylic end cap. Connect the camera to the Raspberry Pi using the appropriate cable and route it neatly along the electronics tray.
 
 ### 7. Connect Thruster Controls
-Connect the two thruster control lines to the Navigator (Pixhawk):
-1. Connect the first thruster to Main Out 1
-2. Connect the second thruster to Main Out 2
+Connect the two thruster control lines to the Navigator
 
 ### 8. Wire Power Management System
 Connect the power distribution system from the 14.6V battery to the PDB. Wire the kill switch into the power circuit to enable emergency shutdown.
