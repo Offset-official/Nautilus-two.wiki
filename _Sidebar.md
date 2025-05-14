@@ -1,5 +1,5 @@
 ### Basic Info
-* [LoCO 1.0 Capabilities and Limitations](LoCO-1.0-Capabilities-and-Limitations)
+* [Nautilus 1.0 Capabilities and Limitations](Nautilus-One-1.0-Capabilities-and-Limitations)
 * [Read Before Building](Read-Before-Building)
 * [License information](LicenseInformation)
 * [A Note On Names](A-Note-On-Names)
@@ -22,17 +22,15 @@
 * [OS Installation and Configuration (Nano)](Configuring-The-NVIDIA-Jetson-Nano)
 * [Software Installation (Nano)](Software-Installation-Nano)
 * [Network Configuration](Network-Configuration)
-* [Package-Specific Documentation Index](Package-Documentation-Index)
 ### Operations Manual
 * [Regular Maintenance](Regular-Maintenance)
   * [Batteries](Batteries-and-Charging)
   * [Data Offloading](Data-Offloading)
 * [Bench Operation](Bench-Operation)
-* [Transporting LoCO](Transporting-LoCO)
 * [Sample Packing Lists](Sample-Packing-Lists)
 * [Preparing for Deployment](Preparing-for-Deployment)
   * [General Deployment Concerns](General-Deployment-Concerns)
 * [Field Operation Guide](Field-Operation-Guide)
 * [Post-Deployment Operations](Post-Deployment-Operations)
 ### Algorithms
-* [ML Tutorial](ML-Tutorial.md)
+* [ML Tutorial](ML-Tutorial)
