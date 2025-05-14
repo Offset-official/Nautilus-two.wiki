@@ -33,4 +33,4 @@
 * [Field Operation Guide](Field-Operation-Guide)
 * [Post-Deployment Operations](Post-Deployment-Operations)
 ### Algorithms
-* [ML Tutorial](ML-Tutorial.md)
+* [ML Tutorial](ML-Tutorial)
