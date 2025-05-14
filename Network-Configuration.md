@@ -21,94 +21,36 @@ To test, ping the RPI and Nano from one another, and ping them both from the OCU
 
 ## Configuring the RPI's Network
 
-### hosts
-Our hosts file looks very similar to that of the OCU, we just need to define things as before, in `/etc/hosts`
+The Raspberry Pi, in our case, is the device that connects to the OCU via a USB-Ethernet adaptor.  This means that we need to configure the RPI to connect to the OCU via its USB-Ethernet adaptor, and then connect to the Nano via its Ethernet port.
 
-    127.0.0.1 localhost
-    127.0.1.1 rpi
+It also acts as a router between the OCU and the Nano, so we need to configure it to forward packets between the two networks.
 
-    192.168.210.44 Nano jetson
-    192.168.150.14 ocu katla
+Start by assigning the RPI a static IP address on it's USB-Ethernet adaptor (eg, usb0).  This is done in the `/etc/dhcpcd.conf` file.  Add the following lines to the end of the file:  
+```
+interface <usb0>
+static ip_address=192.168.2.2
+```
 
- In our case, the OCU's hostname is [katla](https://en.wikipedia.org/wiki/Catla). Change it to whatever you're using.
+There's an additional step to create a systemd service that will automatically start the USB-Ethernet interface on boot. 
 
-### 50-cloud-init.yaml
-Our RPI image is Ubuntu 18.04, so we need to use netplan. To define our netplan interfaces, we put the following text in the `/etc/netplan/50-cloud-init.yaml` file.
-
-    network:
-      version: 2
-      renderer: networkd
-      ethernets:
-        eth-int:
-         dhcp4: no
-         addresses: [192.168.210.43/24]
-    #     gateway4: 192.168.210.43
-         nameservers:
-           addresses: [8.8.8.8,8.8.4.4]
-        eth-ext:
-          dhcp4: no
-          addresses: [192.168.150.43/24]
-          gateway4: 192.168.150.14
-          nameservers:
-            addresses: [8.8.8.8,8.8.8.4]
-
-To check the file, run `sudo netplan try`. If there are no issues, run `sudo netplan apply`
-
-### routing
-
-For the RPI, we need to make sure that our network configuration passes packets between the OCU and Nano across the eth-internal and eth-external interfaces. 
-
-Make your routing table resemble this:
-
-    Kernel IP routing table
-    Destination     Gateway         Genmask         Flags Metric Ref    Use Iface
-    default         ocu             0.0.0.0         UG    0      0        0 eth-ext
-    default         ebm-rc-1-be501- 0.0.0.0         UG    600    0        0 wlan0
-    10.131.0.0      0.0.0.0         255.255.0.0     U     600    0        0 wlan0
-    link-local      0.0.0.0         255.255.0.0     U     1000   0        0 wlan0
-    192.168.150.0   0.0.0.0         255.255.255.0   U     0      0        0 eth-ext
-    192.168.210.0   0.0.0.0         255.255.255.0   U     0      0        0 eth-int
-
-### 70-persistent-net.rules
-Lastly, get your eth-int and eth-ext interfaces to start on boot by adding lines for them to `/etc/udev/rules.d/70-persistent-net.rules`: 
-
-    SUBSYSTEM=="net", ACTION=="add", DRIVERS=="?*", ATTR{address}=="dc:a6:32:30:43:1c", NAME="eth-int"
-    SUBSYSTEM=="net", ACTION=="add", DRIVERS=="?*", ATTR{address}=="00:0e:c6:51:f0:fe", NAME="eth-ext"
-
-Again, you'll need to update the address to the appropriate MAC address for your device.
+This step is a little hacky and we have not documented it well.  If you are interested in this step, please reach out to us and we can help you set it up.
 
 ## Configuring the Nano's Network
 
+The Nano is connected to the RPI via its Ethernet port.  
 
-### hosts file
-In a process that should be familiar now, in your `/etc/hosts` file, add these lines:
+Again, we need to assign the Nano a static IP address on its Ethernet port. 
 
-    127.0.0.1 localhost
-    127.0.1.1 Nano
-    127.0.1.1 jetson
+The most straightforward way to do this is by logging into the Nano and using the system settings to configure the network. 
 
-    192.168.210.43 pi rpi
-    192.168.150.14 ocu katla
+```
+IP Address: 192.168.2.4
+Netmask: 255.255.255.0
+```
+---
+The OCU needs one additional step to connect to Nano via RPi. Based on your OS, you need to add a route which tells the OCU to send packets destined for the Nano's IP address through the RPI.
 
-Again, use a different name alias for your OCU.
-
-### interfaces file
-This is for the `/etc/network/interfaces` file. 
-
-    auto eth-int
-    iface eth-int inet static
-    	address 192.168.210.44
-    	netmask 255.255.255.0
-    	gateway 192.168.210.43
-
-    #allow-hotplug eth-int
-
-### routing
-Currently, there is no extra routing being done on the Nano. If that changes (possibly to allow general internet traffic to pass to the OCU's wifi, which is currently not working), we'll add documentation here.
-
-### 70-persistent-net.rules file
-This line goes in your `/etc/udev/rules.d/70-persistent-net.rules` file to enable on-boot raising of the internal ethernet interface:
-
-    SUBSYSTEM=="net", ACTION=="add", DRIVERS=="?*", ATTR{address}=="00:04:4b:8c:fa:39", NAME="eth-int"
-
-Again, change your MAC address to the appropriate one for your device.
+For eg, if you are using a Mac, you can add the route by running the following command in the terminal:
+``` bash
+sudo route add -host 192.168.2.4 192.168.2.2
+```
