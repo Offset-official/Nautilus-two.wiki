@@ -1,8 +1,7 @@
 # Batteries
 
 Ensure your batteries maintain the correct amount of charge whether you are storing them, planning to travel with them,
-or are planning to run a field trial with LoCO. Please see the separate page for battery maintenance [here](Batteries-and-Charging) or under regular
-maintenance for these details. This is a critical process that deserves great attention to detail. Please, go read the
+or are planning to run a field trial with Nautilus One. Please see the separate page for battery maintenance [here](Batteries-and-Charging) or under regular maintenance for these details. This is a critical process that deserves great attention to detail. Please, go read the
 battery page.
 
 # Data
@@ -15,7 +14,7 @@ separate page for offloading data [here](Data-Offloading) or under regular maint
 
 # Mechanical Components
 
-Like any mechanical system, there are components on LoCO that may need some additional attention and maintenance. The
+Like any mechanical system, there are components on Nautilus One that may need some additional attention and maintenance. The
 most common of these are the seals that prevent water from entering the tube enclosures. Prior to every deployment and after the
 robot has been sitting for a while, check the seals to make sure they haven’t become dried or cracked. If they are
 completely dried out or show signs of cracking/tearing, replace the seals. Make sure you put a dab of o-ring grease on
@@ -27,8 +26,8 @@ before deployment is attempted.
 
 # Storage Recommendations
 
-We recommend storing your LoCO AUV in a warm, dry place (with limited humidity) due to the sensitive electronics on
-board. Do not store LoCO with the batteries in the tubes. If looking to store your AUV after a recent trial, allow the
+We recommend storing your Nautilus One in a warm, dry place (with limited humidity) due to the sensitive electronics on
+board. Do not store Nautilus One with the batteries in the tubes. If looking to store your AUV after a recent trial, allow the
 AUV to completely drain of water and become completely dry before storage. For long term storage (within the pelican
 case or on a bench) grease all seals and reassemble the robot but do not pull a vacuum within the tubes.
 
