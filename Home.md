@@ -19,8 +19,6 @@ The construction of the physical components of LoCO is somewhat non-ordered. You
 * [Design Improvements](Design-Improvements)
 * [Parts List](https://docs.google.com/spreadsheets/d/11RAL1izb-2vowIL02kaq4gF_TOTkj6Aj5-3dBDbLE1U/edit?usp=sharing)
 * [Fabricating Mounting Structures (General Instructions)](Fabricating-Structures)
-  * [Internal Structures](Fabricating-Internal-Structures)
-  * [External Structures](Fabricating-External-Structures)
 * [Power System Assembly](Power-System-Assembly)
 * [Thruster System Assembly](Thruster-System-Assembly)
 * [Computing System Assembly](Computing-System-Assembly)
