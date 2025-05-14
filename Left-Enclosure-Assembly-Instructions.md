@@ -6,7 +6,7 @@ This guide details the assembly process for the internals of the left enclosure,
 - Raspberry Pi 4
 - Blue Robotics Navigator 
 - Power Distribution Board (PDB)
-- 14.6V Battery
+- 14.8V Battery
 - Battery holder
 - Kill switch
 - Volt meter
@@ -48,7 +48,7 @@ Mount the low light camera to the dedicated bracket using the provided screws. E
 Connect the two thruster control lines to the Navigator
 
 ### 8. Wire Power Management System
-Connect the power distribution system from the 14.6V battery to the PDB. Wire the kill switch into the power circuit to enable emergency shutdown.
+Connect the power distribution system from the 14.8V battery to the PDB. Wire the kill switch into the power circuit to enable emergency shutdown.
 
 ### 9. Connect Raspberry Pi to Navigator
 Connect the Raspberry Pi 4 to the Navigator using the telemetry cable for communication between the two systems.
