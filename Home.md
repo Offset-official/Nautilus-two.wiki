@@ -1,7 +1,7 @@
 # Nautilus One Documentation
 
 ![](../blob/main/img/PerspectiveViewMiniBot.png?raw=true)
-Welcome to Nautilus One's Wiki! Here, you'll find some basic information about Nautilus's capabilities and licensing, assembly instructions, configuration instructions, and an operations manual.  We recommend reading in order first, then coming back to specifics you need later.
+Welcome to Nautilus One's Wiki! Here, you'll find some basic information about Nautilus's capabilities and licensing, assembly instructions, configuration instructions, and an operations manual.  We recommend reading in order first, then coming back to specifics you need later. This wiki is forked from [LOCO AUV](https://github.com/LoCO-AUV/loco_config/wiki) as our project was first inspired LoCO.
 
 Please note that, as you can find in the [License information](License-Information), this is an open-source project. As such, we plan to release our updates and improvements to Nautlius One over time, we would like to see people submitting their own improvements and additions, and we hope to be helpful to people looking for help. However, we will **not provide commercial-level support for Nautilus One.** Due to the nature of the project, we cannot guarantee help or support for anyone who chooses to build their own Nautilus, though we hope to create a mutually helpful and productive community around the robot. Thank you for your understanding.
 
