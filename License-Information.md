@@ -1,7 +1,6 @@
-Copyright (c) The Regents of the University of Minnesota
+Copyright (c) Offset | Plaksha University
 
-Maintainer: Junaed Sattar and The Interactive Robotics and Vision Laboratory.
-
+Maintainer: MuRAL lab
 The source code for the project are released under the [GNU Public License Version 3](https://www.gnu.org/licenses/gpl-3.0.txt). The design documentation is released under the Creative Commons ShareALike License ([Attribution-ShareAlike 4.0 International](https://creativecommons.org/licenses/by-sa/4.0/legalcode)). The preamble text for both are below.
 
 ### GNU Public License Version 3
