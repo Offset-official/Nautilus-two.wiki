@@ -1,6 +1,7 @@
 ## Circuit Diagram
 
-![Circuit Diagram](images/nautilus-one-circuit-diagram.jpg)
+![Circuit Diagram]<img width="385" height="339" alt="image" src="https://github.com/user-attachments/assets/422723db-3c63-404a-ab37-a3be678e7666" />
+
 
 ###
 
