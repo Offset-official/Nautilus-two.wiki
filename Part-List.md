@@ -12,10 +12,10 @@ This is a comprehensive list of all components required for the AUV build. The t
 | 4 | Power Distribution Board (PDB) | 3 | Power distribution | [Link](https://robu.in/product/pdb-xt60-w-bec-5v-12v/) |
 | 5 | Crimp Terminal Male | 2 | Connections | [Link](https://www.amazon.in/2-54-Crimp-Terminal-Dupont-Style/dp/B09VCK9MLQ/) |
 | 6 | Crimp Terminal Female | 2 | Connections | [Link](https://www.amazon.in/Crimp-Terminal-Female-Dupont-Style/dp/B09VCJ5M29/) |
-| 7 | Jetson Nano 4GB | 1 | Main computer | |
+| 7 | Jetson Orin Nano Super 4GB | 1 | Main computer | |
 | 8 | Raspberry Pi 4B | 1 | Secondary computer | |
 | 9 | Sandisk 32GB SD Card | 2 | Storage | |
-| 10 | T200 Thruster with ESC | 3 | Propulsion | |
+| 10 | T200 Thruster with ESC | 6 | Propulsion | |
 | 11 | Game Pad | 1 | Manual control | |
 | 12 | XT60 Connectors | 4 | Power connections | |
 | 13 | XT90 Connectors | 2 | Power connections | |
@@ -39,7 +39,7 @@ This is a comprehensive list of all components required for the AUV build. The t
 
 | Sr. No. | Item | Quantity | Use |
 |---------|------|----------|-----|
-| 1 | WetLink Penetrator M10 - 6.5mm LC | 5 | Thruster cable connections |
+| 1 | WetLink Penetrator M10 - 6.5mm LC | 6 | Thruster cable connections |
 | 2 | SS Socket Head M4 x 16mm | | Endcap to flange |
 | 3 | SS M4 Nut | | For aluminum endcap |
 | 4 | SS Socket Head M4 x 30mm | | Join clamps/tierods |
@@ -61,7 +61,7 @@ This is a comprehensive list of all components required for the AUV build. The t
 | 20 | Pressure Cap | 1 | Enclosure sealing |
 | 21 | Safety Cap Thruster | 1 | Thruster protection |
 | 22 | 4.5mm Penetrator | 1 | Cable connection |
-| 23 | 6.5mm Penetrator | 3 | Cable connection |
+| 23 | 6.5mm Penetrator | 4 | Cable connection |
 | 24 | Tie Rods SS | 6 | Structural support |
 | 25 | Helicoils | | Thread reinforcement |
 | 26 | Standoffs | | Component mounting |
@@ -70,3 +70,4 @@ This is a comprehensive list of all components required for the AUV build. The t
 | 29 | AR Tags | | Visual positioning |
 | 30 | Silicone Gaskets | | Sealing |
 | 31 | Extension Cord | 1 | Power extension |
+| 32 | WetLink Penetrator M10 - 8.5mm LC | 4 | Thruster cable connections |
