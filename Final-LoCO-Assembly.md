@@ -1,5 +1,7 @@
 This page covers how to take your two completed internal structures for the left and right enclosure and complete the assembly of the robot. At this point, you should have two assembled internal structures, two enclosures with assembled front end caps, and the two assembled rear end caps attached to the internal structures.
 
+<img width="793" height="604" alt="image" src="https://github.com/user-attachments/assets/9af48240-fce5-4cd9-af74-b86ad14cbfa4" />
+
 ## Attaching Enclosures Together
 To attach the enclosures together, first affix the clamps to the enclosures. One set should be attached near the rear of the enclosure and the other midway through. For precise locations, refer to the CAD model. Simply place these clamps around the enclosure and secure them with the bolts provided by BlueRobotics. Note that only one side of the screw holes for each clamp is threaded, so ensure the appropriately threaded sides are aligned when attaching.
 
