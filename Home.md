@@ -1,10 +1,7 @@
-# Nautilus One Documentation
-![WhatsApp Image 2025-03-19 at 7 37 26 AM](https://github.com/user-attachments/assets/8ade5154-160d-4673-a158-026c7e2eaf7a)
+# Nautilus II Documentation
+<img width="793" height="604" alt="image" src="https://github.com/user-attachments/assets/ef84a8e3-8893-4549-9069-1fbdf87e1da2" />
 
-Welcome to Nautilus One's Wiki! Here, you'll find some basic information about Nautilus's capabilities and licensing, assembly instructions, configuration instructions, and an operations manual.  We recommend reading in order first, then coming back to specifics you need later. This wiki is forked from [LOCO AUV](https://github.com/LoCO-AUV/loco_config/wiki) as our project was first inspired by LoCO.
-
-<img src="images/nautilus-render.png" alt="nautilus" width=400>
-<img src="images/nautilus-underwater.png" alt="nautilus" width=400>
+Welcome to Nautilus II's Wiki! Here, you'll find some basic information about Nautilus's capabilities and licensing, assembly instructions, configuration instructions, and an operations manual.  We recommend reading in order first, then coming back to specifics you need later. This wiki is forked from [LOCO AUV](https://github.com/LoCO-AUV/loco_config/wiki) as our project was first inspired by LoCO.
 
 ### Basic Info
 
@@ -15,7 +12,7 @@ Welcome to Nautilus One's Wiki! Here, you'll find some basic information about N
 [//]: # (* [A Note On Names]&#40;A-Note-On-Names&#41;)
 
 ### Assembly Instructions
-The construction of the physical components of Nautilus One is somewhat non-ordered. You can do things in whatever order you want for the most part, though some things will depend on others. 
+The construction of the physical components of Nautilus II is somewhat non-ordered. You can do things in whatever order you want for the most part, though some things will depend on others. 
 
 * [Design Improvements](Design-Improvements)
 * [Parts List](Part-List)
@@ -40,13 +37,13 @@ Install the OS and configure all computing devices before placing the devices in
 * [Package-Specific Documentation Index](Package-Documentation-Index)
 
 ### Operations Manual
-This portion of the documentation contains directions for use of a completed Nautilus One. 
+This portion of the documentation contains directions for use of a completed Nautilus II. 
 
 * [Regular Maintenance](Regular-Maintenance)
   * [Batteries](Batteries-and-Charging)
   * [Data Offloading](Data-Offloading)
 * [Bench Operation](Bench-Operation)
-* [Transporting Nautilus One](Transporting-Nautilus-One)
+* [Transporting Nautilus II](Transporting-Nautilus-One)
 * [Sample Packing Lists](Sample-Packing-Lists)
 * [Preparing for Deployment](Preparing-for-Deployment)
   * [General Deployment Concerns](General-Deployment-Concerns)
