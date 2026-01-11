@@ -18,13 +18,11 @@ We will use 2 12AWG wire to transfer power to the Eletronics Enclosure (2 separa
 We use male-female crimp-terminals to keep the connections modular.
 
 
-- We are using a MOSFET based circuit for the relay circuit.
+- We are using a MOSFET based circuit for the switching circuit. This connects directly with the battery eliminating the need for a step-down/buck converter. 
 
 ### Killswitch
 We use the Blue Robotics [Killswitch](https://bluerobotics.com/store/comm-control-power/switch/switch-10-5a-r1/). Since it is not rated for high-current, we are prompted to use a Relay Circuit for switching.
 
-### Relay Circuit
-<img src="images/relay.png" width="400">
 
 // TO DO
 
