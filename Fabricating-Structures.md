@@ -14,14 +14,15 @@ Our 3D printed components include:
 - **Spacer for clamps**: Component ensuring correct spacing between clamped elements 
 - **Battery holders**: Component ensuring battery is held firmly inside the enclosures
 - **Vectored Thruster Mount**: Component made from SLA so that it can strong and non porous.
-
+- **Camera mounts**: Component made from SLA to hold the camera in place. 
 ## Laser Cut Parts
 
 We export DXF files directly from SolidWorks sketches for our laser cutting needs. Our laser cut components include:
 
-- **Weight plates**: 8mm thickness, providing ballast and structural support [DXF file](https://plakshauniversity1-my.sharepoint.com/:f:/g/personal/abhinav_lodha_plaksha_edu_in/EuhwNFwvGQROuq9IEUYVRxQBGrruBD9XCcuziDSMfbcsYA?e=pQEqrC)
-- **Electronics plate**: 3mm thickness (could have been 5mm), serving as the mounting surface for electronic components [DXF file](https://plakshauniversity1-my.sharepoint.com/:f:/g/personal/abhinav_lodha_plaksha_edu_in/Ek8DQRI-2txKk1QLcW62ba4BYyEgK4Q1DJzKTjejJKBE4A?e=5HtUwe)
-- **Camera mounts**: 3mm thickness. For mounting the low light cameras on the electronics tray. [DXF file](https://plakshauniversity1-my.sharepoint.com/:f:/g/personal/abhinav_lodha_plaksha_edu_in/ElqinEuesF9BloBHDfgUIdUBYBF7wEWKR22ko5a1ug8fIQ?e=9hxqXx)
+- **ACP Weight plates**: 8mm thickness, providing ballast and structural support
+- **Acrylic Electronics plate**: 5mm thickness, serving as the mounting surface for electronic components
+- **Acrylic Eletronics plate holder**: 8mm thickness, for mounting the electronics tray. 
+- **ACP Chassis**: 3mm thickness, for holding the enclosures and mount the thrusters. 
 
 ## Printing Stickers
 
